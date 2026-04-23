@@ -1,0 +1,373 @@
+cert.pem
+-----BEGIN CERTIFICATE-----
+MIIDCTCCAfGgAwIBAgIUUO0ToqKY5800FPIk6gOzeIMaGaswDQYJKoZIhvcNAQEL
+BQAwFDESMBAGA1UEAwwJbG9jYWxob3N0MB4XDTI2MDQxMjE5MDMyNloXDTI3MDQx
+MjE5MDMyNlowFDESMBAGA1UEAwwJbG9jYWxob3N0MIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEA0MTYe/CtCieHEMmH9SjEPmlu2t3q692/N72p0g3N5APG
+TFbzvOLBoDheAR3OPiPqacBma4FvFvODtjMUAdukLasHqFMJdWcFty5U9Jf0+QuM
+M74nM8K/Ag2FMyO08othAfEy+c40KBQgVqmER3K2DtFN+MLCJfmTVh5UOfi2Xx25
+gC0YJrbxeIhf0ZWMcpSBoMX8JQ5+JRNkG6WTWl7VMmhyxd8iHJ8kMPYyOhY1EBQM
+f2NkhJNCfefY/x8+pzgJZQ8lH3MIvliJ26g2mbiGv2OdYI1doR+389SgS2l8djq0
+7li2nfOVNKTOEjFv5Wu1BJ3DXoyJV6MgMz5oQ2N3jQIDAQABo1MwUTAdBgNVHQ4E
+FgQUh4ZwjnmySpHOtMqjGaGvA9GbCh4wHwYDVR0jBBgwFoAUh4ZwjnmySpHOtMqj
+GaGvA9GbCh4wDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAr95A
+ATcvUXgJi9W+/ZJyj2cLhdfXMIdDWnvwQD9vz1NpNZooG3D3ItoTcPuJet7S8Ees
+KzcjQtHN2aBsalu4gzuTDeRC8RTVyJOgKGTXdNFHq5JSSTALJlxi5qTsvVdR5uhS
+Tf5ZXHqY/rotPY4G0JMMLXg19gfYFnNRCLeWbQD4UfJPFNPD4/lga7+ncsiazAZ8
+WwkIJtnJHM86BaJnp4H1eRxq0PkCSGi+djIrY1UrfwiEO78FP3oi9dM9i96Vnr6/
+z108JAKwifboHg+2b0jkgmsZd+Oh2SRoBvytNIr7ytLPGtTJ/m795ECJRRRNGjFe
+LmpywSkSBpt0HpBjsA==
+-----END CERTIFICATE-----
+
+key.pem
+-----BEGIN PRIVATE KEY-----
+MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDQxNh78K0KJ4cQ
+yYf1KMQ+aW7a3err3b83vanSDc3kA8ZMVvO84sGgOF4BHc4+I+ppwGZrgW8W84O2
+MxQB26QtqweoUwl1ZwW3LlT0l/T5C4wzviczwr8CDYUzI7Tyi2EB8TL5zjQoFCBW
+qYRHcrYO0U34wsIl+ZNWHlQ5+LZfHbmALRgmtvF4iF/RlYxylIGgxfwlDn4lE2Qb
+pZNaXtUyaHLF3yIcnyQw9jI6FjUQFAx/Y2SEk0J959j/Hz6nOAllDyUfcwi+WInb
+qDaZuIa/Y51gjV2hH7fz1KBLaXx2OrTuWLad85U0pM4SMW/la7UEncNejIlXoyAz
+PmhDY3eNAgMBAAECggEAQlikgfLxUx5PvsaFRiTABSOlnrnS7EWK/PByFTbc3V9T
+uDQT/s3DgiMXwNwTjM0GNLh39Cdswgr+qzsdWx/N09OcOeK1yVFF0DrRte/K4xDH
+7DO8qqbz4/efAqsQ2NnxqNfZ/uiIy8nloxT5XGl4sUnUMT/XypC/wake1FOVxbEN
+nCFly3mcFApRKEBVPWbgyJWqNQVwK3ClMMyEy4fb0o11hkoKcW/s/LYu1VFU7U80
+TaJ20Xm8q+oSlsQgPVUsN9HBpJre1jibG0/eZQcEZkeApZSykOwzhJzL6Vhl64QR
+1JWvp8a3uoFk4lS9C8i8fpjhXCbuA3FBV5DtLS380wKBgQD8lSbz3og1VrrPtw1g
+Yy+s82TVV2zuAXsqVqsSQ/ltbhrA1FHu9unsB7mYQUrgDl1HpKc/eYMNibLtinLy
+wVhZ6EB+Mm39pzGQbXpr0Itd8cJJJcN0hS0/JYM+R92TZq0O4tFWRLyMJvGWhqta
+FnaKwDsMcE2ZfAfDtchwRFzT+wKBgQDTl/CdOzdc4kHsbhIhoMHU6UhQKWKK36ft
+JsREYSNzhlB1sBe6RgYROFjSceM0hlr8xSqT5oUqDLAyXGURR9NJ+PzsdD/+aSMJ
+e+ihvWb8QWLT9IOpxqp1ApoRaTYc5RMAFxnbTm/bz+dBD909Og/T9Wu39OLEfTL8
+Kgw8Gg2EFwKBgAx7tqQg4Gx6b9sqOeAEpuuOT/J3UqvkqNir1eKeN2qgIXRcSfxc
+ea0vqI2M1I2ESDntOlLZx49Yud4hlJLI2XwADYfvKB58L+fqcT143hpzg12oHyPY
+HSdczEK8vIe3cGAm95+i4AqxNglxeHCIYa1z2LdBqaQnTB7xEgnyZwAXAoGBAIAe
+JcDuVA1XqlcAJtZZwkOqpPB0vogb+E/uAzTsJE0U7K712sgdEhtnJND3yHzLRVh8
+AdXf5I2bdSxpKYEXHmZR7sM1eHIRMvfRIQCd8DeZV7/C893evuNumd8k93Dze1e4
+pR1XFv/fmMSaWHl0KJVMqtaN3qjerfplc1cI51otAoGBAMqb46x1Vs+AHjVcLBI8
+5rX8kpvNkVgM87eCZvs73ScQ1b/EM9WpXE8pdHP9AobNwgXLTN+b0t/Kiga/xQ8E
+MnQ9ndcuoxqBDhlLkGm5oMO2ZBvnSaXYF2XsgL/hdgbEpIGplj3e2TZ230AUKqKG
+hY0N5cVjKQBVmNKwJ5zGqu9B
+-----END PRIVATE KEY-----
+
+.env
+PORT=8443
+CASDOOR_ENDPOINT=https://localhost
+NODE_TLS_REJECT_UNAUTHORIZED=0
+CLIENT_ID=be61491bfda39add098e
+CLIENT_SECRET=850aba9cef94b0f2b5855cfe20dad54c89b37dd0
+REDIRECT_URI=https://localhost:8443/callback
+SESSION_SECRET=secret
+
+frontend/vite.config.js
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import fs from 'fs'
+import path from 'path'
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    https: {
+      key: fs.readFileSync(path.resolve(__dirname, '../key.pem')),
+      cert: fs.readFileSync(path.resolve(__dirname, '../cert.pem')),
+    },
+    port: 5173,
+    host: 'localhost'
+  }
+})
+
+frontend/package.json
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "axios": "^1.15.2",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite": "^8.0.9"
+  }
+}
+
+frontend/src/main.jsx
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+import App from './App.jsx'
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+)
+
+frontend/src/App.jsx
+import React, { useEffect, useState } from 'react';
+import axios from 'axios';
+
+function App() {
+  const [userInfo, setUserInfo] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    axios.get('https://localhost:8443/user-info', { withCredentials: true })
+      .then(res => {
+        setUserInfo(res.data);
+        setLoading(false);
+      })
+      .catch(err => {
+        console.error('Not logged in or error:', err);
+        setLoading(false);
+      });
+  }, []);
+
+  const handleLogin = () => {
+    window.location.href = 'https://localhost:8443/login';
+  };
+
+  if (loading) return <div>Loading...</div>;
+
+  return (
+    <div style={{ padding: '20px', fontFamily: 'Arial' }}>
+      <h1>OIDC Integration with Casdoor</h1>
+      {!userInfo ? (
+        <button onClick={handleLogin} style={{ padding: '10px 20px', fontSize: '16px', cursor: 'pointer' }}>
+          Login with OIDC
+        </button>
+      ) : (
+        <div>
+          <h2>User Information</h2>
+          <pre style={{ backgroundColor: '#f4f4f4', padding: '10px' }}>
+            {JSON.stringify(userInfo, null, 2)}
+          </pre>
+          <button onClick={() => window.location.href = '/'} style={{ marginTop: '10px' }}>
+            Refresh
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default App;
+
+frontend/index.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OIDC Lab</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
+package.json
+{
+  "name": "web3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "backend": "node server.js",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.15.2",
+    "concurrently": "^9.2.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "passport": "^0.7.0",
+    "passport-openidconnect": "^0.1.2"
+  }
+}
+
+server.js
+require('dotenv').config();
+const express = require('express');
+const https = require('https');
+const fs = require('fs');
+const passport = require('passport');
+const OpenIDConnectStrategy = require('passport-openidconnect').Strategy;
+const cookieParser = require('cookie-parser');
+const session = require('express-session');
+const cors = require('cors');
+
+const app = express();
+
+const options = {
+  key: fs.readFileSync('key.pem'),
+  cert: fs.readFileSync('cert.pem'),
+  minVersion: 'TLSv1.2',
+  maxVersion: 'TLSv1.2',
+  ciphers: 'AES128-SHA:AES256-SHA:RSA-AES128-GCM-SHA256',
+  honorCipherOrder: true
+};
+
+app.use(cors({
+  origin: 'https://localhost:5173',
+  credentials: true
+}));
+app.use(cookieParser());
+app.use(express.json());
+app.use(session({
+  secret: process.env.SESSION_SECRET,
+  resave: false,
+  saveUninitialized: true,
+  cookie: {
+    secure: true,
+    sameSite: 'none'
+  }
+}));
+
+app.use(passport.initialize());
+app.use(passport.session());
+
+passport.use('oidc', new OpenIDConnectStrategy({
+  issuer: process.env.CASDOOR_ENDPOINT,
+  authorizationURL: `${process.env.CASDOOR_ENDPOINT}/login/oauth/authorize`,
+  tokenURL: `${process.env.CASDOOR_ENDPOINT}/api/login/oauth/access_token`,
+  userInfoURL: `${process.env.CASDOOR_ENDPOINT}/api/userinfo`,
+  clientID: process.env.CLIENT_ID,
+  clientSecret: process.env.CLIENT_SECRET,
+  callbackURL: process.env.REDIRECT_URI,
+  scope: 'openid profile email'
+}, (issuer, profile, done) => {
+  return done(null, profile);
+}));
+
+passport.serializeUser((user, done) => {
+  done(null, user);
+});
+
+passport.deserializeUser((obj, done) => {
+  done(null, obj);
+});
+
+app.get('/login', passport.authenticate('oidc'));
+
+app.get('/callback',
+  passport.authenticate('oidc', { failureRedirect: '/login' }),
+  (req, res) => {
+    res.cookie('auth_token', req.sessionID, { httpOnly: true, secure: true, sameSite: 'none' });
+    res.redirect('https://localhost:5173');
+  }
+);
+
+app.get('/user-info', (req, res) => {
+  if (req.isAuthenticated()) {
+    res.json(req.user);
+  } else {
+    res.status(401).json({ error: 'Unauthorized' });
+  }
+});
+
+const PORT = process.env.PORT;
+https.createServer(options, app).listen(PORT, () => {
+  console.log(`HTTPS Server running at https://localhost:${PORT}`);
+});
+
+nginx.conf
+events {
+    worker_connections 1024;
+}
+
+http {
+    server {
+        listen 443 ssl;
+        server_name localhost;
+
+        ssl_certificate /etc/nginx/ssl/cert.pem;
+        ssl_certificate_key /etc/nginx/ssl/key.pem;
+
+        location / {
+            proxy_pass http://casdoor:8000;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+        }
+    }
+}
+
+docker-compose.yml
+version: '3.8'
+services:
+  db:
+    image: mysql:8.0
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: casdoor
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql:/var/lib/mysql
+
+  casdoor:
+    image: casbin/casdoor:v1.652.0
+    restart: always
+    depends_on:
+      - db
+    environment:
+      - RUNNING_IN_DOCKER=true
+      - DRIVER_NAME=mysql
+      - DATA_SOURCE_NAME=root:root@tcp(db:3306)/
+      - DB_NAME=casdoor
+      - ENDPOINT=http://localhost:8000
+    ports:
+      - "8000:8000"
+
+conf/app.conf
+appname = casdoor
+httpport = 8000
+runmode = dev
+copyrequestbody = true
+driverName = mysql
+dataSourceName = casdoor:casdoor@tcp(casdoor-db:3306)/
+dbName = casdoor
+showSql = false
+redisEndpoint =
+defaultStorageProvider =
+isSelfRegistrationRequired = false
+appId =
+appSecret =
+certFile =
+keyFile =
+tokenKey =
+tokenExpireTime = 24
+verificationCodeTimeout = 10
+initScore = 2000
+logPostOnly = true
+origin = "https://localhost"
+staticBaseUrl = ""
+isCloudIntelligentAnalysis = false
+isDemoMode = false
+batchSize = 100
+enableAuditLog = true
+httpProxy =
+isProxy = false
+
