@@ -2,8 +2,6 @@ require('dotenv').config();
 const express = require('express');
 const https = require('https');
 const fs = require('fs');
-const passport = require('passport');
-const OpenIDConnectStrategy = require('passport-openidconnect').Strategy;
 const cookieParser = require('cookie-parser');
 const session = require('express-session');
 const cors = require('cors');
@@ -35,43 +33,60 @@ app.use(session({
   }
 }));
 
-app.use(passport.initialize());
-app.use(passport.session());
-
-passport.use('oidc', new OpenIDConnectStrategy({
-  issuer: process.env.CASDOOR_ENDPOINT,
-  authorizationURL: `${process.env.CASDOOR_ENDPOINT}/login/oauth/authorize`,
-  tokenURL: `${process.env.CASDOOR_ENDPOINT}/api/login/oauth/access_token`,
-  userInfoURL: `${process.env.CASDOOR_ENDPOINT}/api/userinfo`,
-  clientID: process.env.CLIENT_ID,
-  clientSecret: process.env.CLIENT_SECRET,
-  callbackURL: process.env.REDIRECT_URI,
-  scope: 'openid profile email'
-}, (issuer, profile, done) => {
-  return done(null, profile);
-}));
-
-passport.serializeUser((user, done) => {
-  done(null, user);
+app.get('/login', (req, res) => {
+  const authUrl = `${process.env.CASDOOR_ENDPOINT}/login/oauth/authorize?` +
+    new URLSearchParams({
+      client_id: process.env.CLIENT_ID,
+      response_type: 'code',
+      redirect_uri: process.env.REDIRECT_URI,
+      scope: 'openid profile email',
+      state: 'state_placeholder'
+    }).toString();
+  res.redirect(authUrl);
 });
 
-passport.deserializeUser((obj, done) => {
-  done(null, obj);
-});
+app.get('/callback', async (req, res) => {
+  const { code } = req.query;
+  if (!code) return res.status(400).json({ error: 'No code provided' });
 
-app.get('/login', passport.authenticate('oidc'));
+  try {
+    const tokenResponse = await fetch(`${process.env.CASDOOR_ENDPOINT}/api/login/oauth/access_token`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({
+        grant_type: 'authorization_code',
+        client_id: process.env.CLIENT_ID,
+        client_secret: process.env.CLIENT_SECRET,
+        code: code,
+        redirect_uri: process.env.REDIRECT_URI
+      })
+    });
 
-app.get('/callback',
-  passport.authenticate('oidc', { failureRedirect: '/login' }),
-  (req, res) => {
+    const tokens = await tokenResponse.json();
+    if (tokens.error) {
+      return res.status(400).json(tokens);
+    }
+
+    const userResponse = await fetch(`${process.env.CASDOOR_ENDPOINT}/api/userinfo`, {
+      headers: {
+        'Authorization': `Bearer ${tokens.access_token}`
+      }
+    });
+
+    const user = await userResponse.json();
+    req.session.user = user;
+    
     res.cookie('auth_token', req.sessionID, { httpOnly: true, secure: true, sameSite: 'none' });
     res.redirect('https://localhost:5173');
+  } catch (error) {
+    console.error('Auth error:', error);
+    res.status(500).json({ error: 'Authentication failed' });
   }
-);
+});
 
 app.get('/user-info', (req, res) => {
-  if (req.isAuthenticated()) {
-    res.json(req.user);
+  if (req.session.user) {
+    res.json(req.session.user);
   } else {
     res.status(401).json({ error: 'Unauthorized' });
   }
@@ -81,3 +96,4 @@ const PORT = process.env.PORT;
 https.createServer(options, app).listen(PORT, () => {
   console.log(`HTTPS Server running at https://localhost:${PORT}`);
 });
+
