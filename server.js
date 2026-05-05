@@ -2,6 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const https = require('https');
 const fs = require('fs');
+const crypto = require('crypto');
 const cookieParser = require('cookie-parser');
 const session = require('express-session');
 const cors = require('cors');
@@ -67,15 +68,22 @@ app.get('/callback', async (req, res) => {
       return res.status(400).json(tokens);
     }
 
-    const userResponse = await fetch(`${process.env.CASDOOR_ENDPOINT}/api/userinfo`, {
-      headers: {
-        'Authorization': `Bearer ${tokens.access_token}`
-      }
-    });
+    const [headerB64, payloadB64, signatureB64] = tokens.id_token.split('.');
+    const jwksRes = await fetch(`${process.env.CASDOOR_ENDPOINT}/.well-known/jwks`);
+    const { keys } = await jwksRes.json();
 
-    const user = await userResponse.json();
-    req.session.user = user;
-    
+    const publicKey = crypto.createPublicKey({ key: keys[0], format: 'jwk' });
+    const verify = crypto.createVerify('RSA-SHA256');
+    verify.update(`${headerB64}.${payloadB64}`);
+
+    if (!verify.verify(publicKey, signatureB64, 'base64url')) {
+      return res.status(401).json({ error: 'Invalid signature' });
+    }
+
+    const claims = JSON.parse(Buffer.from(payloadB64, 'base64url').toString());
+    if (claims.exp < Date.now() / 1000) return res.status(401).json({ error: 'Expired' });
+
+    req.session.user = claims;
     res.cookie('auth_token', req.sessionID, { httpOnly: true, secure: true, sameSite: 'none' });
     res.redirect('https://localhost:5173');
   } catch (error) {
